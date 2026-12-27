@@ -24,7 +24,7 @@ This repository publishes downloadable iCalendar files for school term dates.
 
 ## Recent work
 
-The 2027/28 Haringey council dates were added to the ICS and pushed in commit `3868bd3` (`Add Haringey 2027/28 term dates`). The existing 2026/27 St Michael's inset entries were already present.
+The 2027/28 Haringey council dates were added to the ICS and pushed in commit `3868bd3` (`Add Haringey 2027/28 term dates`). The existing 2026/27 St Michael's inset entries were already present. Commit `3c11ea9` (`Fix 2027 summer holiday range`) corrected the 2027 summer holiday to run from 23 July through 31 August, with the next term beginning on 1 September.
 
 ## Future update checklist
 
